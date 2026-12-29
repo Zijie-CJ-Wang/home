@@ -11,7 +11,7 @@ I'm a Ph.D candidate in Finance at Warwick Business School. I work on **Macro-Fi
 
 **I am on the 2026/2027 job market.**
 
-[CV](https://github.com/Zijie-CJ-Wang/home/blob/master/files/CV_Zijie_Wang_2026_11.pdf)  &emsp; [zijie.wang.1@warwick.ac.uk](zijie.wang.1@warwick.ac.uk) 
+[CV](https://github.com/Zijie-CJ-Wang/home/blob/master/files/CV_Zijie_Wang_2026_12.pdf)  &emsp; [zijie.wang.1@warwick.ac.uk](zijie.wang.1@warwick.ac.uk) 
 
 
 ## Working Papers
@@ -38,6 +38,8 @@ I'm a Ph.D candidate in Finance at Warwick Business School. I work on **Macro-Fi
     **Companion paper**:  forthcoming in <em>AEA Papers and Proceedings</em>
 
 3. Foreign Exchange Interventions and Intermediary Constraints (with <a href="https://sites.google.com/usp.br/alexferreira/home" style="color: inherit;"><em>Alex Ferreira</em></a>, <a href="https://rorymullen.net/" style="color: inherit;"><em>Rory Mullen</em></a>, <a href="https://www.giovanni-ricco.com/" style="color: inherit;"><em>Giovanni Ricco</em></a>, and <a href="https://ganeshvnatraj.netlify.app/" style="color: inherit;"><em>Ganesh Viswanath-Natraj</em></a>). [Paper](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4976307) 
+
+    **Minor Revision**, <em>Journal of International Economics</em>
 
     <details class="abstract">
       <summary>Abstract</summary>
